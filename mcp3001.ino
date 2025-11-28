@@ -23,6 +23,10 @@ void setup()
 
 void loop()
 {
+
+  uint16_t val = mcp1.read(0);
+  Serial.println(val);
+  
   delay(1000); //una acquisizione al secondo
 }
 
